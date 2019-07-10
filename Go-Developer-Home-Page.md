@@ -1,0 +1,1 @@
+Welcome to the Magic Lantern Go Developer Wiki. This tool is used to provide documentation concerning the development tasks and methodologies for the Magic Lantern Go projects. Here you can find reference to valuable information concerning Magic Lantern development tasks as it pertains to the Go platform.
