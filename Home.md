@@ -6,3 +6,7 @@ Additional Magic Lantern Go Studio Organization documentation can be found on th
 
 The following wiki documentation for the Go platform is available:
 * [[Go Developer Home Page]]
+
+## Github Gists
+
+Magic Lantern gists (user and developer words of wisdom), can be found on the Github [WizzerWorks Gists](https://gist.github.com/WizzerWorks) web page.
